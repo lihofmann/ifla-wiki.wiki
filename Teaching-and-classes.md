@@ -14,7 +14,7 @@ You might have a very mixed group from the different study programs in your cour
 
 * The manager of the Anglistik study programs is Heidi Altmann
 
-## Section: Modules and students TODO
+## Section: Modules and students WIP
 - add links for modulhandbucj etc? (LH)
 
 
@@ -33,6 +33,6 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 > [!TIP]
 > Rooms tend to be busier between Tuesdays and Thursdays, which are the most popular days for teaching.
 
-## Work in progress notes and questions:
+## Section: Scheduling and planning classes WIP
 - any recommendations or "best practice" on how to plan teaching time (for example, I now know that we shouldn't schedule teaching for Wednesday afternoons, and that ) (KD)
 - It would be useful to see some examples of a typical syllabus and examples of courses set up on ILIAS. (KD)
