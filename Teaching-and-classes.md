@@ -1,4 +1,4 @@
-# 1 Scheduling classes
+# 1. Scheduling classes
 ## 1.1 Time slots
 Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/study/application/academic-calendar/) during the following time slots:
 
@@ -17,7 +17,7 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 - any recommendations or "best practice" on how to plan teaching time (for example, I now know that we shouldn't schedule teaching for Wednesday afternoons, and that ) (KD)
 - It would be useful to see some examples of a typical syllabus and examples of courses set up on ILIAS. (KD)
 
-# 2 Managing exams
+# 2. Managing exams
 ## 2.1 Study programs
 
 > [!NOTE]
@@ -69,16 +69,16 @@ On C@mpus, you need to set up one examination date (term paper deadline or exam 
 * For more advanced classes that require more time to study and review, it makes sense to schedule during [a non-lecture period](https://www.uni-stuttgart.de/en/study/application/academic-calendar/).
 * Make sure to set up exam dates before the [sign-up period](https://www.student.uni-stuttgart.de/en/exams/deadlines/).
 
-# 3 Grading
+# 3. Grading
 Some questions (WIP)
 * I also would appreciate more information on the grading system, as I'm not familiar with German grades (1-5 and subdivisions) and how they correspond to the 100-point scale, for example (KD)
 * Are there also any standard assessment criteria for written work? (KD)
 * When does marking usually happen and when are the grades released? (KD)
 
-# 4 Some tips for using ILIAS
+# 4. Some tips for using ILIAS
 Class contents will be provided to the students on the online platform ILIAS.
 
-## Creating ILIAS pages
+### Creating ILIAS pages
 An ILIAS page for each of your classes will be created automatically before each semester. ILIAS courses will be created by C@mpus itself, but you still need to activate them (setting "online") in ILIAS when you are ready for students to see it. Unsure how? Contact Ralf.
 
 ### Adding students
@@ -88,3 +88,41 @@ C@mpus will transfer all attendees within a few minutes automatically to ILIAS a
 > [!TIP]
 > In the settings for a course, you can enter the period of time during which this class is taught. This will cause current classes to show up on the top of the list of classes for people that are signed up for it. Without this, classes are not sorted by term or date, and even current classes show up lower in the list.
 > Another way of dealing with this would be marking your current courses as favorites (but in that case, this solution will not affect the way your class is displayed for students).
+
+# 5. Classroom logistics
+> [!TIP]
+> Official information on the university infrastructure for employees is available [in German (only) here](https://www.beschaeftigte.uni-stuttgart.de/uni-services/infrastruktur/).
+
+## 5.1 Projecting slides
+The classrooms usually do not have desktop computers for sharing slides, so you should plan to bring your own laptop and connect to the classroom system via an HDMI cable.
+
+> [!CAUTION]
+> **Room 2.11 in Breitscheidstraße 2b**
+> You need a special adapter in this room for connecting your computer to the projector. You can get the adapter from Ralf. When you first connect your computer, a software is automatically downloaded from the internet. So make sure you have an internet connection, e.g., via eduroam.
+
+## 5.2 Using audio
+Many classrooms have speakers that can be used to play audio. This should work using the HDMI connection or the headphone cable that is also present in most classrooms. However, many of us have had some issues getting this to work properly.
+
+### Troubleshooting audio
+Heidi has contacted the multimedia support team for our stadtmitte campus to get help with this problem. Here is the guide for troubleshooting they have shared:
+
+- **Check Audio Output:** Make sure your laptop is set to set to the correct sound output source (for HDMI the output should be called “Crestron.”).
+- **Reset Mute:** If there is still no audio, press the “Mute” button on the touch panel (a red bar will appear), then press it again to unmute (the red bar will disappear).
+- **Contact Hotline:** If the issue persists, call the multimedia support hotline at 0711 685 8 11 11 (also listed under the “Help” tab on the touch panel). Usually, issues will be solved within minutes so that class can resume.
+
+## 5.3 Multimedia support contact
+The contact info for the multimedia support team for our stadtmitte campus:
+> S. Ackermann
+> S. - C. Girlescu
+
+> Zentrale Verwaltung
+> Multimedia Stadtmitte
+ 
+> Dezernat 6 – Facility Management
+> Universität Stuttgart
+> Keplerstrasse 17
+> 70174 Stuttgart
+ 
+- Tel.:   +49 (0) 711 / 685 – 8 11 11
+- Fax:   +49 (0) 711 / 685 – 8 36 14
+- Mail:  [multimedia.stadtmitte@verwaltung.uni-stuttgart.de](mailto:multimedia.stadtmitte@verwaltung.uni-stuttgart.de)
