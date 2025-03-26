@@ -1,0 +1,13 @@
+> [!NOTE]
+> Welcome to the department. This wiki collects some useful info.
+>
+>For **new team members**, this document will be helpful during your first semester at the department, to learn about how certain things work, related to admin or teaching.
+>
+>For **ongoing team members**, this document will act as a reminder and allow you to find answers about admin, policies, infrastructure, etc.
+
+> [!IMPORTANT]
+> **About this document:** If you would like to add something, or encounter an issue that is not described here, please consider writing a short blurb when you figured it out. For editing access and help get in tough with Lisa ([lisa.hofmann@ling.uni-stuttgart.de](mailto:lisa.hofmann@ling.uni-stuttgart.de)).
+
+### How to use:
+* You could read through the entire document, but the best way to use this will probably be to use it as a **reference resource** whenever a question comes up. Familiarize yourself with the table of contents, and come back to this document whenever a question comes up.
+* This is a **living document**. Some information is incomplete or work in progress. If you learn new information that is helpful, or if you can add some relevant information, please consider contributing.
