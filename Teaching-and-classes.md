@@ -112,15 +112,14 @@ Heidi has contacted the multimedia support team for our stadtmitte campus to get
 
 ## 5.3 Multimedia support contact
 The contact info for the multimedia support team for our stadtmitte campus:
-> S. Ackermann
-> S. - C. Girlescu
 
-> Zentrale Verwaltung
-> Multimedia Stadtmitte
+**Zentrale Verwaltung, Multimedia Stadtmitte**
+- S. Ackermann
+- S. - C. Girlescu
  
-> Dezernat 6 – Facility Management
-> Universität Stuttgart
-> Keplerstrasse 17
+> Dezernat 6 – Facility Management,
+> Universität Stuttgart,
+> Keplerstrasse 17,
 > 70174 Stuttgart
  
 - Tel.:   +49 (0) 711 / 685 – 8 11 11
