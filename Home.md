@@ -12,4 +12,4 @@
 # Missing info?
 - If you would like to add something, or encounter an issue that is not described here, please consider writing a short blurb when you figured it out.
 - For editing access and help get in tough with Lisa ([lisa.hofmann@ling.uni-stuttgart.de](mailto:lisa.hofmann@ling.uni-stuttgart.de)).
-- ([GitHub Wiki Docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages))
+- ([GitHub Wiki Docs]https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
