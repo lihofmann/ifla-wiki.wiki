@@ -1,6 +1,7 @@
 <details>
 
-# 1 Modules and students
+<summary># 1 Modules and students</summary>
+
 ## 1.1 Study programs
 
 > [!NOTE]
