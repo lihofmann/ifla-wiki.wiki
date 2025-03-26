@@ -1,13 +1,8 @@
-> [!NOTE]
-> Welcome to the department. This wiki collects some useful info.
->
->For **new team members**, this document will be helpful during your first semester at the department, to learn about how certain things work, related to admin or teaching.
->
->For **ongoing team members**, this document will act as a reminder and allow you to find answers about admin, policies, infrastructure, etc.
+* [BA English](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
+* [BEd English Education](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-teaching-qualification-b.a./) or [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
+* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is a very international group. The linguistic background of the students from this program is very diverse.)
+* [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
+* B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
+* You might have a very mixed group from the different study programs in your course. The majority of students in introductory classes is usually BA English Lehramt followed by some BA Anglistik students. Advanced courses are usually more mixed. Each study program has different modules assigned to your class (see next point).
 
-> [!IMPORTANT]
-> **About this document:** If you would like to add something, or encounter an issue that is not described here, please consider writing a short blurb when you figured it out. For editing access and help get in tough with Lisa ([lisa.hofmann@ling.uni-stuttgart.de](mailto:lisa.hofmann@ling.uni-stuttgart.de)).
-
-### How to use:
-* You could read through the entire document, but the best way to use this will probably be to use it as a **reference resource** whenever a question comes up. Familiarize yourself with the table of contents, and come back to this document whenever a question comes up.
-* This is a **living document**. Some information is incomplete or work in progress. If you learn new information that is helpful, or if you can add some relevant information, please consider contributing.
+The manager of the Anglistik study programs is Heidi Altmann
