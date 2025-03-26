@@ -1,4 +1,5 @@
-# Study programs
+# Modules and students
+## Study programs
 
 > [!NOTE]
 > Students in your courses can be enrolled in one of the following study programs below:
@@ -12,3 +13,6 @@
 You might have a very mixed group from the different study programs in your course. The majority of students in introductory classes is usually BA English Lehramt followed by some BA Anglistik students. Advanced courses are usually more mixed. Each study program has different modules assigned to your class (see next point).
 
 * The manager of the Anglistik study programs is Heidi Altmann
+
+## Section: Modules and students TODO
+- add links for modulhandbucj etc? (LH)
