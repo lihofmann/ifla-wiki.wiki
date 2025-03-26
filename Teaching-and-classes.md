@@ -75,4 +75,16 @@ Some questions (WIP)
 * Are there also any standard assessment criteria for written work? (KD)
 * When does marking usually happen and when are the grades released? (KD)
 
-# 4 Some tips for using 
+# 4 Some tips for using ILIAS
+Class contents will be provided to the students on the online platform ILIAS.
+
+## Creating ILIAS pages
+An ILIAS page for each of your classes will be created automatically before each semester. ILIAS courses will be created by C@mpus itself, but you still need to activate them (setting "online") in ILIAS when you are ready for students to see it. Unsure how? Contact Ralf.
+
+### Adding students
+C@mpus will transfer all attendees within a few minutes automatically to ILIAS as long as they have an ILIAS-Account and have initially logged-in after creating one. Students who do not yet have an ILIAS account or have never logged in will not be visibly transferred, so it might be you don't have the exact same numbers of students in C@mpus and ILIAS. Also 'Hohenheim students' (and other externals) still need to be added manually in ILIAS as they do not have C@mpus access.
+
+### Organizing and sorting classes
+> [!TIP]
+> In the settings for a course, you can enter the period of time during which this class is taught. This will cause current classes to show up on the top of the list of classes for people that are signed up for it. Without this, classes are not sorted by term or date, and even current classes show up lower in the list.
+> Another way of dealing with this would be marking your current courses as favorites (but in that case, this solution will not affect the way your class is displayed for students).
