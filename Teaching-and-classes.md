@@ -1,5 +1,5 @@
-# Modules and students
-## Study programs
+# 1. Modules and students
+## 1.1 Study programs
 
 > [!NOTE]
 > Students in your courses can be enrolled in one of the following study programs below:
@@ -14,12 +14,12 @@ You might have a very mixed group from the different study programs in your cour
 
 * The manager of the Anglistik study programs is Heidi Altmann
 
-## Section: Modules and students WIP
+## 1.X WIP
 - add links for modulhandbucj etc? (LH)
 
 
-# Scheduling and planning classes
-## Time slots
+# 2. Scheduling and planning classes
+## 2.1 Time slots
 Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/study/application/academic-calendar/) during the following time slots:
 
 | **Teaching time slots**  |
@@ -33,6 +33,6 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 > [!TIP]
 > Rooms tend to be busier between Tuesdays and Thursdays, which are the most popular days for teaching.
 
-## Section: Scheduling and planning classes WIP
+## 2.X WIP
 - any recommendations or "best practice" on how to plan teaching time (for example, I now know that we shouldn't schedule teaching for Wednesday afternoons, and that ) (KD)
 - It would be useful to see some examples of a typical syllabus and examples of courses set up on ILIAS. (KD)
