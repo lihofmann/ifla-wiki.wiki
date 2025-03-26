@@ -1,6 +1,7 @@
 # Experience level and pay grade
 This is relevant for employees that have accumulated some work experience since earning an MA degree. 
-You need to make sure that you get paid right
+
+The pay level is based on how many years you have already worked in a qualified role since earning an MA degree. Make sure you get paid right.
 
 # Foreign doctoral degrees
 This is relevant for employees that have a doctoral degree from abroad.
