@@ -1,3 +1,5 @@
+<details>
+
 # 1 Modules and students
 ## 1.1 Study programs
 
@@ -17,6 +19,7 @@ You might have a very mixed group from the different study programs in your cour
 ## 1.X WIP
 - add links for modulhandbucj etc? (LH)
 
+</details>
 
 # 2 Scheduling and planning classes
 ## 2.1 Time slots
@@ -45,11 +48,17 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 * Make sure to set up exam dates before the [sign-up period](https://www.student.uni-stuttgart.de/en/exams/deadlines/).
 
 ## 3.1 Types of exams
-There are different types of exams and the Prüfungsordnung for each study program determines which types of exams can be used in which module. The types of exams are:
+There are different types of exams and the Prüfungsordnung for each study program (linked below) determines which types of exams can be used in which module. The types of exams are:
 
 * Written exam
+> - “schriftliche Prüfungen”
 * Oral exam
 * LBP
+> - LBPs Do not include an oral continuation exam
+
+1. schriftliche Modulprüfungen, 
+2. mündliche Modulprüfungen, 
+3. lehrveranstaltungsbegleitende Prüfungen
 
 - more details should be added here
 
