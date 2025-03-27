@@ -55,12 +55,18 @@ The students should know which module they are taking your classes for, and how 
 
 * BEd English Education:
 	- [Study plan](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
-	- [Module guide](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max&pStStudiumNr=&pStartSemester=&pStpStpNr=1158) (c@mpus-login required, click the little book to see current Modulhandbuch versions)
+	- [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max&pStStudiumNr=&pStartSemester=&pStpStpNr=1158) 
 
 * MEd English Education: [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/wbstpcs.showSpoTree?pStStudiumNr=&pSJNr=1708&pStpStpNr=1156&pStartSemester=)
 
-* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./)
+* MA EASEL:
+	- [Study plan](https://www.uni-stuttgart.de/studium/studienangebot_assets/english_american_studies_english-linguistics/pdf/SVP_MA_English_2021.engl.pdf)
+	- [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max&pStStudiumNr=&pStartSemester=&pStpStpNr=1076)
+
 * [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
+	- [Study plan](https://www.uni-stuttgart.de/studium/studienangebot_assets/computational-linguistics/pdf/MScCL-study-plan_PO-2024_2024-01-12.pdf)
+	- [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max;lang=en&pStStudiumNr=&pStartSemester=&pStpStpNr=1221)
+
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
 
 
