@@ -12,6 +12,7 @@ The campus management portal C@MPUS is used for checking enrollment to your clas
 Here is a link to the university's description of the C@MPUS portal.
 - [EN](https://www.student.uni-stuttgart.de/en/digital-services/campus/)
 - [DE](https://www.student.uni-stuttgart.de/uni-a-bis-z/CMPUS--Das-Campus-Management-Portal-der-Universitaet-Stuttgart/)
+
 - Your campus username is your employee user account (acXXXXXX).
 - Your PW is your SIAM password.
 
