@@ -25,7 +25,7 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 
 * [BA English](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
 * [BEd English Education ("Lehramt")](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-teaching-qualification-b.a./) or [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
-* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is a very international group. The linguistic background of the students from this program is very diverse.)
+* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is an international group with diverse backgrounds in linguistics.)
 * [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
 
@@ -45,7 +45,8 @@ Mostly in the advanced courses, but also in introductory courses, students will 
 
 
 ### Module guides 
-The following links show the number of ECTS for various modules in module guides and study plans for our programs:
+The students should know which module they are taking your classes for, and how many ECTS they are expecting to earn. If they don't they should find the information in the module guides for their study program. Here are the links showing the number of ECTS for various modules in module guides and study plans for our programs, for reference:
+
 * BA English:
 	- [Study plan](https://www.uni-stuttgart.de/studium/bachelor/anglistik-b.a./studium/)
 	- [Module guide](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max;lang=de&pStStudiumNr=&pStartSemester=&pStpStpNr=1006)
@@ -56,8 +57,9 @@ The following links show the number of ECTS for various modules in module guides
 	- [Study plan](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
 	- [Module guide](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max&pStStudiumNr=&pStartSemester=&pStpStpNr=1158) (c@mpus-login required, click the little book to see current Modulhandbuch versions)
 
-* [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
-* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is a very international group. The linguistic background of the students from this program is very diverse.)
+* MEd English Education: [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/wbstpcs.showSpoTree?pStStudiumNr=&pSJNr=1708&pStpStpNr=1156&pStartSemester=)
+
+* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./)
 * [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
 
