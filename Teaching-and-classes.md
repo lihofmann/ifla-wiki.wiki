@@ -24,17 +24,43 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 > Students in your courses can be enrolled in one of the following study programs below:
 
 * [BA English](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
-* [BEd English Education](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-teaching-qualification-b.a./) or [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
+* [BEd English Education ("Lehramt")](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-teaching-qualification-b.a./) or [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
 * [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is a very international group. The linguistic background of the students from this program is very diverse.)
 * [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
 
 You might have a very mixed group from the different study programs in your course. The majority of students in introductory classes is usually BA English Lehramt followed by some BA Anglistik students. Advanced courses are usually more mixed. Each study program has different modules assigned to your class (see next point).
 
-* For many classes, this comes with a mix of modules that your class can be taken for, with **exams for different levels of ECTS-credits**. You can find the relevant modules and their assigned number (Prüfungsnummer) in the KVV, that Ralf Bothner sends around before the semester starts, below your course description. The Modulhandbuch for each study program (see the above links) can tell you how many ECTS students receive for passing the exam.
+### Students from PH Ludwigsburg and Hohenheim University
+Some of our courses are open for students from the PH Ludwigsburg and Hohenheim University. Those students are special cases in many respects:
+* They cannot register for courses on C@mpus. So they will inform you some time before the semester starts. We intend to offer them a spot if they ask.
+* They cannot register for the ILIAS course. We have to enter them manually with their user name. They can tell you.
+* They cannot register for exams/term papers. Hence, after grading we send them a certificate about their grade for Hohenheim ([pdf](https://www.pse-stuttgart-ludwigsburg.de/wp-content/uploads/2016/05/Anerkennungsformular-f%C3%BCr-Lehramtsstudierende-der-Uni-Stuttgart-und-Hohenheim.pdf)) or for PH Ludwigsburg ([pdf](https://www.pse-stuttgart-ludwigsburg.de/wp-content/uploads/2016/05/Anerkennungsformular-f%C3%BCr-Lehramtsstudierende-der-PH-Ludwigsburg.pdf)).
 
-### WIP
-- add links for modulhandbuch etc? (LH)
+
+## Different number of ECTS-credits for the same course
+Mostly in the advanced courses, but also in introductory courses, students will take your course for different modules. The different modules are not always worth the same amount of ECTS points. So, it is common that you will have to create different tasks for 3, 6, and 9 ECTS points for the same class.
+* Here is an example of how to deal with this for term papers: The length of the term paper depends on the number of credits, e.g., 2000 words per 3 credits. The task could be reduced for 3 ECTS.
+* Here is an example of how to deal with this for exams: We usually do not offer exams for 3 ECTS. So everybody writes an exam for 6 ECTS. For 9 ECTS, there is an additional 3 ECTS take-home exam which counts one third of the grade, while the exam counts two thirds.
+
+
+### Module guides 
+The following links show the number of ECTS for various modules in module guides and study plans for our programs:
+* BA English:
+	- [Study plan](https://www.uni-stuttgart.de/studium/bachelor/anglistik-b.a./studium/)
+	- [Module guide](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max;lang=de&pStStudiumNr=&pStartSemester=&pStpStpNr=1006)
+(c@mpus-login required, click the little book to see current Modulhandbuch versions)
+	- For the BA, students can select English as a major subject ("Hauptfach") or a minor ("Nebenfach") the above links show the modules for the English major, but the minor program consists of a subset of the same modules
+
+* BEd English Education:
+	- [Study plan](https://www.uni-stuttgart.de/en/study/bachelor-programs/english-b.a./)
+	- [Module guide](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max&pStStudiumNr=&pStartSemester=&pStpStpNr=1158) (c@mpus-login required, click the little book to see current Modulhandbuch versions)
+
+* [MEd English Education](https://www.uni-stuttgart.de/en/study/study-programs/English-M.Ed.-Teaching-Qualification-00001/)
+* [MA EASEL](https://www.uni-stuttgart.de/en/study/study-programs/English-and-American-Studies---English-Linguistics-M.A./) (This is a very international group. The linguistic background of the students from this program is very diverse.)
+* [M.Sc. Computational linguistics](https://www.uni-stuttgart.de/en/study/study-programs/Computational-Linguistics-M.Sc-00001./)
+* B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
+
 
 ## 2.2 Types of exams
 There are different types of exams and the Prüfungsordnung for each study program (linked below) determines which types of exams can be used in which module. The types of exams are:
