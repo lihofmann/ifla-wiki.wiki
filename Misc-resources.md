@@ -1,5 +1,6 @@
 # Funding opportunities
-- https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/wissenschaftliche-netzwerke
+- Networks (multi-year group connecting multiple locations): https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/wissenschaftliche-netzwerke
+- Summer schools and workshops: https://vanriemsdijkfoundation.org/
 
 # PhD + Postdoc resources
 - GRADUS (our Graduate Academy) offers workshops for doctoral candidates and post-docs: https://www.gradus.uni-stuttgart.de/en/qualification-program/
