@@ -120,10 +120,11 @@ An ILIAS page will be created automatically for each class that is listed in c@m
 
 #### Publishing your class
 - When classes are created by the system, they are still "offline", which means that they are hidden from the students.
+![Screenshot of what you see when an ILIAS page has just been created](https://github.com/lihofmann/ifla-welcome/blob/main/assets/img/empty-ilias-course.png?raw=true)
 
 - Edit your class page by adding new objects and editing your page. 
 
-- When you are ready ready for students to see it, publish your page by setting a check-mark under Settings > visibility > Online.
+- When you are ready ready for students to see it, publish your page by setting a check-mark under Settings > Availability > Online.
 
 ### Adding students
 C@mpus will transfer all attendees within a few minutes automatically to ILIAS as long as they have an ILIAS-Account and have initially logged-in after creating one. Students who do not yet have an ILIAS account or have never logged in will not be visibly transferred, so it might be you don't have the exact same numbers of students in C@mpus and ILIAS. Also 'Hohenheim students' (and other externals) still need to be added manually in ILIAS as they do not have C@mpus access.
