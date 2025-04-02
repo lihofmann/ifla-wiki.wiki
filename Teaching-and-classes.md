@@ -151,7 +151,11 @@ Many classrooms have speakers that can be used to play audio. This should work u
 ### Troubleshooting audio
 Heidi has contacted the multimedia support team for our stadtmitte campus to get help with this problem. Here is the guide for troubleshooting they have shared:
 
+- **Connect HDMI** 
 - **Check Audio Output:** Make sure your laptop is set to set to the correct sound output source (for HDMI the output should be called “Crestron.”).
+	Screenshot of where to choose audio output on mac:
+	![Screenshot of where to choose audio output on mac](https://github.com/lihofmann/ifla-welcome/blob/main/assets/img/apple-sound-crestron.png?raw=true)
+
 - **Reset Mute:** If there is still no audio, press the “Mute” button on the touch panel (a red bar will appear), then press it again to unmute (the red bar will disappear).
 - **Contact Hotline:** If the issue persists, call the multimedia support hotline at 0711 685 8 11 11 (also listed under the “Help” tab on the touch panel). Usually, issues will be solved within minutes so that class can resume.
 
