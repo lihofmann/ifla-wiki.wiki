@@ -42,11 +42,11 @@ C@mpus will transfer all attendees within a few minutes automatically to ILIAS a
 > In the settings for a course, you can enter the period of time during which this class is taught. This will cause current classes to show up on the top of the list of classes for people that are signed up for it. Without this, classes are not sorted by term or date, and even current classes show up lower in the list.
 > Another way of dealing with this would be marking your current courses as favorites (but in that case, this solution will not affect the way your class is displayed for students).
 
-# 5. Classroom logistics
+# Classroom infrastructure
 > [!TIP]
 > Official information on the university infrastructure for employees is available [in German (only) here](https://www.beschaeftigte.uni-stuttgart.de/uni-services/infrastruktur/).
 
-## 5.1 Projecting slides
+## Projecting slides
 The classrooms usually do not have desktop computers for sharing slides, so you should plan to bring your own laptop and connect to the classroom system via an HDMI cable.
 
 > [!CAUTION]
