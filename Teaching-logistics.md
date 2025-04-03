@@ -23,7 +23,7 @@ Class contents will be provided to the students on the online platform ILIAS.
 ### Creating ILIAS pages
 An ILIAS page will be created automatically for each class that is listed in c@mpus at the beginning of a semester.
 
-#### No ILIAS pages?
+#### ILIAS page missing?
 - If you log in to ILIAS, and you do not see a page for each of the classes, something may have gone wrong, since your profile was not yet linked to the classes on c@mpus at the time that the class was created (see also [IT services/Personal info in the university system](https://github.com/lihofmann/ifla-welcome/wiki/IT-services#personal-info-in-the-university-system)). If this happened to you, Ralf can email ILIAS support to request that they manually connect you to your classes. 
 
 #### Publishing your class
