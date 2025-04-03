@@ -89,7 +89,7 @@ On C@mpus, you need to set up one examination date (term paper deadline or exam 
 ## Grading scale
 * I also would appreciate more information on the grading system, as I'm not familiar with German grades (1-5 and subdivisions) and how they correspond to the 100-point scale, for example (KD)
 
-From <https://en.wikipedia.org/wiki/Academic_grading_in_Germany>:
+Based on <https://en.wikipedia.org/wiki/Academic_grading_in_Germany>:
 
 | Percentage   | German grades | University | Descriptor                                                                                     |
 |-------------|--------------|------------|------------------------------------------------------------------------------------------------|
