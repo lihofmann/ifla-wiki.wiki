@@ -80,5 +80,4 @@ The contact info for the multimedia support team for our stadtmitte campus:
 > 70174 Stuttgart
  
 - Tel.:   +49 (0) 711 / 685 – 8 11 11
-- Fax:   +49 (0) 711 / 685 – 8 36 14
 - Mail:  [multimedia.stadtmitte@verwaltung.uni-stuttgart.de](mailto:multimedia.stadtmitte@verwaltung.uni-stuttgart.de)
