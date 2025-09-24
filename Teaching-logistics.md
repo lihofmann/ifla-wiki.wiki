@@ -17,6 +17,9 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 - any recommendations or "best practice" on how to plan teaching time (for example, I now know that we shouldn't schedule teaching for Wednesday afternoons, and that ) (KD)
 - It would be useful to see some examples of a typical syllabus and examples of courses set up on ILIAS. (KD)
 
+# c@mpus sign-up and waitlists
+Students enrolled at the Uni Stuttgart register for your classes through the c@mpus platform. The maximum class sizes set in c@mpus are determined by our department. If a class reaches its limit, additional students are placed on a waitlist. To keep student numbers balanced across all courses in a module, please do not admit students from your waitlist until the other courses in that module are full, or until you have coordinated with the other instructors teaching in the same module.
+
 # Some tips for using ILIAS
 Class contents will be provided to the students on the online platform ILIAS.
 
