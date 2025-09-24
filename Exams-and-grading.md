@@ -78,6 +78,10 @@ On C@mpus, you need to set up one examination date (term paper deadline or exam 
 > [!TIP]
 > If students failed an exam, or are sick, they can sign up for a repeat exam (Wiederholungsprüfung) even outside of the regular exam sign-up period. A condition for this is that they orignally signed up for the first exam during the sign-up period.
 
+
+> [!IMPORTANT]
+> You are required to offer a repeat exam (Wiederholungsprüfung) for each of the modules you courses serve in the semester following your class. For example, if you taught Language and Cognition in the winter semester, a repeat exam for the associated modules should be offered in the summer semester.
+
 ## 2.4 Planning exam times
 * You have a lot of freedom around planning and managing your classes and this applies to exams as well.
 * For introductory classes, it can make sense to schedule an exam in the final class meeting.
