@@ -51,8 +51,10 @@ The students should know which module they are taking your classes for, and how 
 
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
 
-### The number of ECTS credits can also be found 
+### Find it on c@mpus
 
+The number of ECTS credits for the modules associated with a class can also be found on c@mpus:
+Meine Lehrveranstaltungen > title of your course > Stellung im Studienplan/ECTS-Credits > Details > then for each module, you should have a clickable icon of a book for information from the module guide.
 
 ## Types of exams
 There are different types of exams and the Prüfungsordnung for each study program (linked below) determines which types of exams can be used in which module. The types of exams are:
