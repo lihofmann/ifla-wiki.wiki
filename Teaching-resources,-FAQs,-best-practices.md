@@ -15,9 +15,6 @@ This is by the COZIL committee of the LSA: <https://www.lsadc.org/AF_MemberCommi
 # Use of AI
 - [https://www.beschaeftigte.uni-stuttgart.de/en/teaching/digital-teaching/use-of-ai-in-teaching/](https://www.beschaeftigte.uni-stuttgart.de/en/teaching/digital-teaching/use-of-ai-in-teaching/)
 
-### Sample statement about use of generative AI (in case no use of AI is allowed)
-
-
 ### Sample statement about use of generative AI (in case certain uses are allowed)
 Generative AI may be used as an assistive tool to help you edit your writing for clarity and conciseness, organize your notes, or perform similar tasks that involve restructuring content and ideas that you have developed yourself. This will only be useful to you carefully review all outputs and can confidently take full authorship of the final content. The use of generative AI to generate ideas or any text that is not carefully edited by you is strictly prohibited and, in any case, will not yield results that would be useful for this class. This policy requires that students include an AI statement with their submissions (which Al tools are used and why). It is mandatory to keep a record of the Al prompts used in the assignment, in case the exam board asks for it.
 (You can also use the memory function in the Al tool to save the prompts and upload history.)
