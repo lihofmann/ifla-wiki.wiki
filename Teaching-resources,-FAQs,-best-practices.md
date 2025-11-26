@@ -31,5 +31,11 @@ This is by the COZIL committee of the LSA: <https://www.lsadc.org/AF_MemberCommi
 
 - https://www.sz.uni-stuttgart.de/en/writing_center/mainpage/courses_workshops/ Academic writing courses
 
+### Sample text about accommodations for disability/chronic illness
+The University of Stuttgart strives to make all learning experiences accessible for all students. If you antici-
+pate or experience academic barriers based on your disability or chronic illness, please let me know as soon as
+possible so that we can privately discuss options. For accommodations concerning exams, please contact the
+[chair of the Prüfungsausschuss](https://www.student.uni-stuttgart.de/beratung/pruefungsausschuss/). More information about accommodations and contact information for advisory services [can be found here](https://www.student.uni-stuttgart.de/en/counseling/disability/). If you need support making these arrangements, or if would like to discuss other things you may need to participate in this class, please get in touch.
+
 ### Other resources for students
 - Anna Pryslopska's slides on using AI in student reports: <https://pryslopska.com/slides/AI/report.html#/title-slide>
