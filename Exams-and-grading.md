@@ -81,11 +81,11 @@ On C@mpus, you need to set up one examination date (term paper deadline or exam 
 * In the intranet for employees, you also find information on how to enter dates for exams and term papers [here](https://www.izus.uni-stuttgart.de/itap/campus/co-hauptprozesse/pruefung/) (also only in German).
 
 > [!TIP]
-> If students failed an exam, or are sick, they can sign up for a repeat exam (Wiederholungsprüfung) even outside of the regular exam sign-up period. A condition for this is that they orignally signed up for the first exam during the sign-up period.
+> If students failed an exam, or are sick, they can sign up for a repeat exam (Wiederholungsprüfung) even outside of the regular exam sign-up period. A condition for this is that they originally signed up for the first exam during the sign-up period. (although I am not sure how strongly this is enforced)
 
 
 > [!IMPORTANT]
-> You are required to offer a repeat exam (Wiederholungsprüfung) for each of the modules you courses serve in the semester following your class. For example, if you taught Language and Cognition in the winter semester, a repeat exam for the associated modules should be offered in the summer semester.
+> You are required to offer a repeat exam (Wiederholungsprüfung) for each of the modules you courses serve, generally within six months after the original exam date. For example, if you taught Language and Cognition in the winter semester, a repeat exam for the associated modules should be offered before or in the summer semester.
 
 ## 2.4 Planning exam times
 * You have a lot of freedom around planning and managing your classes and this applies to exams as well.
