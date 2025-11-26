@@ -5,10 +5,27 @@
 # Teaching resources
 ## Advising and student theses
 - ILIAS wiki about final theses (login required):  <https://ilias3.uni-stuttgart.de/goto_Uni_Stuttgart_cat_2454513.html>
+- IfLA guidelines for theses and papers: <https://www.ling.uni-stuttgart.de/institut/ifla/PDF_Upload/Allgemeine-Info/Alte-Formblaetter-zu-Hausarbeiten/Formblaetter-Hausarbeit-Neu/Information-on-term-papers-and-theses-in-linguistics_IfLA_2023.pdf>
+- Judith Tonhauser's term paper and thesis guidelines: <https://github.com/judith-tonhauser/teaching-materials/blob/master/6_paper-and-thesis-guidelines.pdf>
 
 ## Diversity in the classroom
 - <https://lgbtqlinguistics.wordpress.com/2024/10/18/make-your-theoretical-syntax-classroom-more-lgbtq-friendly-with-these-5-quick-tips/>
 This is by the COZIL committee of the LSA: <https://www.lsadc.org/AF_MemberCommittee.asp?committeeid=14>
+
+# Use of AI
+- [https://www.beschaeftigte.uni-stuttgart.de/en/teaching/digital-teaching/use-of-ai-in-teaching/](https://www.beschaeftigte.uni-stuttgart.de/en/teaching/digital-teaching/use-of-ai-in-teaching/)
+
+### Sample statement about use of generative AI (in case no use of AI is allowed)
+
+
+### Sample statement about use of generative AI (in case certain uses are allowed)
+Generative AI may be used as an assistive tool to help you edit your writing for clarity and conciseness, organize your notes, or perform similar tasks that involve restructuring content and ideas that you have developed yourself. This will only be useful to you carefully review all outputs and can confidently take full authorship of the final content. The use of generative AI to generate ideas or any text that is not carefully edited by you is strictly prohibited and, in any case, will not yield results that would be useful for this class. This policy requires that students include an AI statement with their submissions (which Al tools are used and why). It is mandatory to keep a record of the Al prompts used in the assignment, in case the exam board asks for it.
+(You can also use the memory function in the Al tool to save the prompts and upload history.)
+
+### Sample statement about academic dishonesty
+Unless collaboration is explicitly requested for a particular task, all the work you do in this course should be your
+own. Academic dishonesty will not be condoned under any circumstances. Any case of cheating or plagiarism
+will be handled according to university policy. Check the [guidelines of the University of Stuttgart here](https://www.student.uni-stuttgart.de/pruefungsorganisation/document/Plagiarism_Prevention_Guidelines.pdf).
 
 # Resources to share with students
 ### Resources for students to include in syllabi
