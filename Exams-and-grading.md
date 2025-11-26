@@ -1,4 +1,5 @@
-Managing exams
+This page provides information about managing exams.
+
 ## Study programs
 
 > [!NOTE]
@@ -20,7 +21,7 @@ Some of our courses are open for students from the PH Ludwigsburg and Hohenheim 
 
 
 ## Different number of ECTS-credits for the same course
-Mostly in the advanced courses, but also in introductory courses, students will take your course for different modules. The different modules are not always worth the same amount of ECTS points. So, it is common that you will have to create different tasks for 3, 6, and 9 ECTS points for the same class.
+Because our courses serve these different study programs, students will take your course for different modules, which can be worth different amounts of ECTS points. So, it is common that you will have to create different class and exam requirements for 3, 6, and 9 ECTS points for the same class.
 * Here is an example of how to deal with this for term papers: The length of the term paper depends on the number of credits, e.g., 2000 words per 3 credits. The task could be reduced for 3 ECTS.
 * Here is an example of how to deal with this for exams: We usually do not offer exams for 3 ECTS. So everybody writes an exam for 6 ECTS. For 9 ECTS, there is an additional 3 ECTS take-home exam which counts one third of the grade, while the exam counts two thirds.
 
@@ -49,6 +50,8 @@ The students should know which module they are taking your classes for, and how 
 	- [Module guide on c@mpus](https://campus.uni-stuttgart.de/cusonline/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/wbstpcs.showSpoTree?$ctx=design=ca2;header=max;lang=en&pStStudiumNr=&pStartSemester=&pStpStpNr=1221)
 
 * B.Sc./M.Sc. Wirtschaftspädagogik (Economic Education) at Hohenheim University
+
+### The number of ECTS credits can also be found 
 
 
 ## Types of exams
