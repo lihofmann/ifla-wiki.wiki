@@ -4,6 +4,7 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 
 | **Teaching time slots**  |
 | ------------- |
+| 8:00–9:30  |
 | 9:45–11:15  |
 | 11:30–13:00  |
 | 14:00–15:30  |
