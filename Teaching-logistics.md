@@ -20,6 +20,11 @@ Classes are scheduled during lecture periods (https://www.uni-stuttgart.de/en/st
 # c@mpus sign-up and waitlists
 Students enrolled at the Uni Stuttgart register for your classes through the c@mpus platform. The maximum class sizes set in c@mpus are determined by our department. If a class reaches its limit, additional students are placed on a waitlist. To keep student numbers balanced across all courses in a module, please do not admit students from your waitlist until the other courses in that module are full, or until you have coordinated with the other instructors teaching in the same module.
 
+You can check the sign-up numbers for the other courses in your modules at:
+c@mpus > LV Erhebung > Linguistik/Anglistik (or c@mpus > Course Administration > 09101)
+
+Then, select the relevant semester and compare the courses in your module.
+
 # Some tips for using ILIAS
 Class contents will be provided to the students on the online platform ILIAS.
 
