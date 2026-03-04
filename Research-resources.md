@@ -13,3 +13,7 @@ Here are some questions about it:
 - ordering books or access to journals for my courses. I now know that I can do this with Ralf's help (KD)
 - I've been asked by the library assistant if the price of the book I need is ok for me - how do I know if it is? Is there a fixed budget for buying books? (KD)
 - How many books are typically ordered for a course, and are these only ebooks or also paper copies? (KD)
+
+# Reimbursements for research expenses
+- reimbursements for what? It would be good to understand which things can be reimbursed  (KD)
+- how they need to be purchased in order to be reimbursed (for example, does travel need to be booked a certain way?).  (KD)
