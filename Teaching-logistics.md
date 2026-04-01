@@ -52,6 +52,13 @@ An ILIAS page will be created automatically for each class that is listed in c@m
 ### Adding students
 C@mpus will transfer all attendees within a few minutes automatically to ILIAS as long as they have an ILIAS-Account and have initially logged-in after creating one. Students who do not yet have an ILIAS account or have never logged in will not be visibly transferred, so it might be you don't have the exact same numbers of students in C@mpus and ILIAS. Also 'Hohenheim students' (and other externals) still need to be added manually in ILIAS as they do not have C@mpus access.
 
+## Adding students from PH Ludwigsburg
+To allow PH Ludwigsburg students to access your ILIAS class via their Moodle-system, you need to enable sharing the ILIAS course via Moodle in your course settings.
+
+- Instructions can be found here (in German) [[text](https://github.com/lihofmann/ifla-wiki/blob/main/assets/ludwigsburg/Ilias%20Kurse%20freigeben.pdf)](https://github.com/lihofmann/ifla-wiki/blob/main/assets/ludwigsburg/Ilias%20Kurse%20freigeben.pdf)
+
+- More information materials about the cooperation with PH Lubdwigsburg in teacher training can be found in this folder: [https://github.com/lihofmann/ifla-wiki/tree/main/assets/ludwigsburg](https://github.com/lihofmann/ifla-wiki/tree/main/assets/ludwigsburg)
+
 ### Organizing and sorting classes
 > [!TIP]
 > In the settings for a course, you can enter the period of time during which this class is taught. This will cause current classes to show up on the top of the list of classes for people that are signed up for it. Without this, classes are not sorted by term or date, and even current classes show up lower in the list.
