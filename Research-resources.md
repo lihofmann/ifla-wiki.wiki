@@ -17,3 +17,6 @@ Here are some questions about it:
 # Reimbursements for research expenses
 - reimbursements for what? It would be good to understand which things can be reimbursed  (KD)
 - how they need to be purchased in order to be reimbursed (for example, does travel need to be booked a certain way?).  (KD)
+
+# IfLA umbrella ethics protocol 
+If you would like to have your studies (or your students' research projects) to be covered under the IfLA umbrella ethics protocol, reach out to Judith or Sabine to receive information about the required paperwork. 
