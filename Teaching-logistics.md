@@ -103,3 +103,12 @@ The contact info for the multimedia support team for our stadtmitte campus:
  
 - Tel.:   +49 (0) 711 / 685 – 8 11 11
 - Mail:  [multimedia.stadtmitte@verwaltung.uni-stuttgart.de](mailto:multimedia.stadtmitte@verwaltung.uni-stuttgart.de)
+
+
+# Class evals 
+
+At the end of a class, students are asked to review your course. 
+
+Students will also receive emails to review modules and study programs. Sabine has asked us to tell students about this, ask them to fill them out, and let them know that these are read by people other than instructors (in the Studienkommission) with the goal of planning and (re-)designing study modules and programs.
+
+
