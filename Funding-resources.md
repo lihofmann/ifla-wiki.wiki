@@ -13,7 +13,7 @@
 - [Marie Skłodowska-Curie Actions](https://marie-sklodowska-curie-actions.ec.europa.eu)
 - [Netherlands: Veni Vidi Vici](https://www.nwo.nl/en/news/vidi-round-2026-now-open-for-pre-proposals?utm_source=chatgpt.com)
 
-# Overviews and reseouces
+# Overviews and resources
 - [Reseach in Germany](https://www.research-in-germany.org/funding-jobs.html)
 
 # Job listings
