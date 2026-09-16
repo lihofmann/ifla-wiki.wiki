@@ -14,6 +14,3 @@
 
 # Overviews and reseouces
 - [Reseach in Germany](https://www.research-in-germany.org/funding-jobs.html)
-
-# Job listings
-- 
